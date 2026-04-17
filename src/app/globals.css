@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-manrope: "Manrope";
+    --font-space-grotesk: "Space Grotesk";
+    --background: 222 47% 11%;
+    --foreground: 220 33% 98%;
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+    --primary: 334 100% 42%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 217 33% 17%;
+    --secondary-foreground: 220 33% 98%;
+    --muted: 220 20% 96%;
+    --muted-foreground: 220 10% 40%;
+    --accent: 335 100% 96%;
+    --accent-foreground: 334 100% 32%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 220 20% 88%;
+    --input: 220 20% 92%;
+    --ring: 334 100% 42%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply min-h-screen bg-background font-sans text-foreground antialiased;
+    background-image:
+      radial-gradient(circle at top left, rgba(212, 0, 90, 0.24), transparent 28%),
+      linear-gradient(180deg, #0f172a 0%, #111827 34%, #f8fafc 34%, #f8fafc 100%);
+  }
+
+  ::selection {
+    background: rgba(212, 0, 90, 0.2);
+  }
+}
+
+@layer components {
+  .panel-surface {
+    @apply rounded-[28px] border border-white/10 bg-white/10 backdrop-blur-xl;
+  }
+
+  .touch-target {
+    min-height: 44px;
+  }
+}
